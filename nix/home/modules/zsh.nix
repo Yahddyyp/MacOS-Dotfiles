@@ -31,23 +31,7 @@
       la = "eza --icons --long --group-directories-first --header --git --inode --blocksize --all";
       lT = "eza --icons --tree --group-directories-first --all";
       lt = "eza --icons --tree --group-directories-first";
-      fix-tmux = "killall -9 tmux; pkill -f tmux; rm -rf /tmp/tmux-$(id -u)";
       cat = "bat";
-      gc = "git commit -m";
-      gca = "git commit -a -m";
-      gp = "git push origin HEAD";
-      gpu = "git pull origin";
-      gst = "git status";
-      glog = "git log --graph --topo-order --pretty='%w(100,0,6)%C(yellow)%h%C(bold)%C(black)%d %C(cyan)%ar %C(green)%an%n%C(bold)%C(white)%s %N' --abbrev-commit";
-      gdiff = "git diff";
-      gco = "git checkout";
-      gb = "git branch";
-      gba = "git branch -a";
-      gadd = "git add";
-      ga = "git add -p";
-      gcoall = "git checkout -- .";
-      gr = "git remote";
-      gre = "git reset";
     };
 
     sessionVariables = {
@@ -62,12 +46,10 @@
           eval "$(/opt/homebrew/bin/brew shellenv)"
         fi
 
-        # Unset LS_COLORS so eza uses its own theme.yml
+        # Unset LS_COLORS so eza uses its own
         unset LS_COLORS
-        export EZA_CONFIG_DIR="$HOME/.config/eza"
-
-        # Atuin keybindings
-        bindkey -M emacs '^R' atuin-search
+  
+        # Atuin keybinds
         bindkey -M viins '^R' atuin-search-viins
         bindkey -M vicmd '^R' atuin-search-vicmd
 

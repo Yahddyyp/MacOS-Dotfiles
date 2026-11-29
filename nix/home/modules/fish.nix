@@ -14,23 +14,7 @@
       la = "eza --icons --long --group-directories-first --header --git --inode --blocksize --all";
       lT = "eza --icons --tree --group-directories-first --all";
       lt = "eza --icons --tree --group-directories-first";
-      fix-tmux = "killall -9 tmux; pkill -f tmux; rm -rf /tmp/tmux-(id -u)";
       cat = "bat";
-      gc = "git commit -m";
-      gca = "git commit -a -m";
-      gp = "git push origin HEAD";
-      gpu = "git pull origin";
-      gst = "git status";
-      glog = "git log --graph --topo-order --pretty='%w(100,0,6)%C(yellow)%h%C(bold)%C(black)%d %C(cyan)%ar %C(green)%an%n%C(bold)%C(white)%s %N' --abbrev-commit";
-      gdiff = "git diff";
-      gco = "git checkout";
-      gb = "git branch";
-      gba = "git branch -a";
-      gadd = "git add";
-      ga = "git add -p";
-      gcoall = "git checkout -- .";
-      gr = "git remote";
-      gre = "git reset";
     };
 
     functions = {
@@ -65,7 +49,6 @@
       set -gx EDITOR nvim
       set -gx VISUAL nvim
       set -e LS_COLORS
-      set -gx EZA_CONFIG_DIR "$HOME/.config/eza"
 
       # Vi keybindings
       set -g fish_key_bindings fish_vi_key_bindings

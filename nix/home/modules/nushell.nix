@@ -69,12 +69,6 @@
         )
       )
 
-      def fix-tmux [] {
-        do { ^killall -9 tmux } | complete
-        do { ^pkill -f tmux } | complete
-        rm -rf $"/tmp/tmux-(id -u)"
-      }
-
       def stop-yabai [] {
         let uid = (id -u | str trim)
         for label in [org.nixos.yabai org.nixos.skhd org.nixos.sketchybar org.nixos.jankyborders] {
@@ -112,21 +106,6 @@
       l = "eza --icons --long --group-directories-first --header --git";
       ll = "eza --icons --long --group-directories-first --header --git --inode --blocksize";
       la = "eza --icons --long --group-directories-first --header --git --inode --blocksize --all";
-      gc = "git commit -m";
-      gca = "git commit -a -m";
-      gp = "git push origin HEAD";
-      gpu = "git pull origin";
-      gst = "git status";
-      glog = "git log --graph --topo-order --pretty='%w(100,0,6)%C(yellow)%h%C(bold)%C(black)%d %C(cyan)%ar %C(green)%an%n%C(bold)%C(white)%s %N' --abbrev-commit";
-      gdiff = "git diff";
-      gco = "git checkout";
-      gb = "git branch";
-      gba = "git branch -a";
-      gadd = "git add";
-      ga = "git add -p";
-      gcoall = "git checkout -- .";
-      gr = "git remote";
-      gre = "git reset";
     };
   };
 

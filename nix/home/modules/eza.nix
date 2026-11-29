@@ -1,4 +1,4 @@
-{ ... }:
+{ config, ... }:
 {
   programs.eza = {
     enable = true;
@@ -11,5 +11,9 @@
     enable = true;
     flavor = "mocha";
     accent = "mauve";
+  };
+
+  home.sessionVariables = {
+    EZA_CONFIG_DIR = "${config.xdg.configHome}/eza";
   };
 }
