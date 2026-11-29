@@ -113,6 +113,14 @@
         "browser.bookmarks.showMobileBookmarks" = false;
         "browser.bookmarks.restore_default_bookmarks" = false;
 
+        "font.name.monospace.x-western" = "Maple Mono NF";
+        "font.size.monospace.x-western" = 16;
+        "font.name.monospace.x-unicode" = "Maple Mono NF";
+        "font.size.monospace.x-unicode" = 16;
+
+        "font.size.variable.x-western" = 16;
+        "font.size.variable.x-unicode" = 16;
+
         "browser.theme.toolbar-theme" = 0; 
         "layout.css.prefers-color-scheme.content-override" = 0; 
 
