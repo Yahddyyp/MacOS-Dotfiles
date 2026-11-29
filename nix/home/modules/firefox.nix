@@ -181,6 +181,7 @@
           placements = {
             widget-overflow-fixed-list = [ ];
             unified-extensions-area = [
+              "ublock0_raymondhill_net-browser-action"
               "sponsorblocker_ajay_app-browser-action"
               "_d7742d87-e61d-4b78-b8a1-b469842139fa_-browser-action"
               "_04188724-64d3-497b-a4fd-7caffe6eab29_-browser-action"
@@ -202,7 +203,6 @@
               "fxa-toolbar-menu-button"
               "reset-pbm-toolbar-button"
               "unified-extensions-button"
-              "ublock0_raymondhill_net-browser-action"
               "smartwindow-group-tabs-button"
               "ai-window-toggle"
             ];
@@ -239,7 +239,7 @@
             "unified-extensions-area"
           ];
           currentVersion = 28;
-          newElementCount = 3;
+          newElementCount = 5;
         };
       };
     };
