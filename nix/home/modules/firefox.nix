@@ -162,6 +162,13 @@
 
         "browser.urlbar.suggest.searches" = false;
         "signon.rememberSignons" = false;
+        "signon.autofillForms" = false;
+        "signon.generation.enabled" = false;
+        "signon.management.page.breach-alerts.enabled" = false;
+        "signon.firefoxRelay.feature" = "disabled";
+
+        "extensions.formautofill.creditCards.enabled" = false;
+        "extensions.formautofill.addresses.enabled" = false;
         "dom.forms.autocomplete.formautofill" = true;
 
         "network.dns.disablePrefetch" = true;
