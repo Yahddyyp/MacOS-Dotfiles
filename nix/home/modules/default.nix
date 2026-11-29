@@ -7,6 +7,7 @@
     ./carapace.nix
     ./eza.nix
     ./fish.nix
+    ./firefox.nix
     ./fzf.nix
     ./gh-dash.nix
     ./gh.nix
