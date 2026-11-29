@@ -35,7 +35,6 @@
     profiles.default = {
       id = 0;
       name = "default";
-      path = "d1g8iqiq.default";
       isDefault = true;
 
       search = {
@@ -113,13 +112,15 @@
         "browser.bookmarks.showMobileBookmarks" = false;
         "browser.bookmarks.restore_default_bookmarks" = false;
 
-        "font.name.monospace.x-western" = "Maple Mono NF";
-        "font.size.monospace.x-western" = 16;
-        "font.name.monospace.x-unicode" = "Maple Mono NF";
-        "font.size.monospace.x-unicode" = 16;
+        "font.default.x-western" = "sans-serif";
+        "font.name.sans-serif.x-western" = "Maple Mono NF";
+        "font.name.serif.x-western" = "Maple Mono NF";
+        "font.name.monospace.x-western" = "Maple Mono NF";  
 
+        "font.size.monospace.x-western" = 16;
         "font.size.variable.x-western" = 16;
         "font.size.variable.x-unicode" = 16;
+        "font.size.monospace.x-unicode" = 16;
 
         "browser.theme.toolbar-theme" = 0; 
         "layout.css.prefers-color-scheme.content-override" = 0; 
@@ -176,6 +177,16 @@
         "network.prefetch-next" = false;
         "nimbus.rollouts.enabled" = false;
         "privacy.clearOnShutdown_v2.formdata" = true;
+
+        "network.trr.mode" = 2;
+        "network.trr.uri" = "https://mozilla.cloudflare-dns.com/dns-query";
+        "network.trr.default_provider_uri" = "https://mozilla.cloudflare-dns.com/dns-query";
+        "network.trr.custom_uri" = "https://mozilla.cloudflare-dns.com/dns-query";
+        "doh-rollout.disable-heuristics" = true;
+
+        "privacy.globalprivacycontrol.enabled" = true;
+        "privacy.globalprivacycontrol.functionality.enabled" = true;
+        "privacy.globalprivacycontrol.pbmode.enabled" = true;
 
         "browser.pageActions.persistedActions" = builtins.toJSON {
           ids = [ "bookmark" ];
