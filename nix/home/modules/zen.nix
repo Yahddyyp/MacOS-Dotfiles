@@ -264,6 +264,7 @@
         "layout.css.prefers-color-scheme.content-override" = 0;
         "widget.macos.titlebar-blend-mode" = "behind-window";
         "browser.tabs.allow_transparent_browser" = true;
+        "zen.theme.acrylic-transparency" = true;
         "zen.view.grey-out-inactive-windows" = false;
         "zen.view.window.scheme" = 0;
 
@@ -286,7 +287,7 @@
         # Transparent Zen (642854b5-88b4-4c40-b256-e035532109df)
         "mod.sameerasw.zen_bg_color_enabled" = false;
         "mod.sameerasw.zen_bg_img_enabled" = false;
-        "mod.sameerasw.zen_compact_sidebar_width" = "165px";
+        "mod.sameerasw.zen_compact_sidebar_width" = "215px";
         "mod.sameerasw.zen_no_shadow" = true;
         "mod.sameerasw.zen_tab_switch_anim" = true;
         "mod.sameerasw.zen_trackpad_anim" = true;
@@ -295,7 +296,7 @@
         "mod.sameerasw.zen_transparent_sidebar_enabled" = true;
         "mod.sameerasw.zen_urlbar_zoom_anim" = true;
         "mod.sameerasw_zen_animations" = "0";
-        "mod.sameerasw_zen_compact_sidebar_type" = "";
+        "mod.sameerasw_zen_compact_sidebar_type" = "0";
         "mod.sameerasw_zen_empty_tab_logo" = "0";
         "mod.sameerasw_zen_light_tint" = "2";
 
@@ -404,9 +405,12 @@
         @import "zen-themes.css";
         @import "catppuccin/userChrome.css";
 
-        :root {
+        :root:root,
+        #main-window {
           --zen-main-browser-background: transparent !important;
           --zen-themed-toolbar-bg: transparent !important;
+          --lwt-sidebar-background-color: transparent !important;
+          --toolbox-bgcolor: transparent !important;
           --toolbox-bgcolor-inactive: transparent !important;
         }
 
