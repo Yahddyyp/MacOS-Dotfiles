@@ -85,7 +85,7 @@
       key = "8";
     };
 
-    "cmd_zenCopyCurrentURL" = {
+    cmd_zenCopyCurrentURL = {
       modifiers = "accel,shift";
       key = "C";
     };
@@ -159,25 +159,11 @@
         ];
 
         engines = {
-          "google" = {
-            metaData.alias = "g";
-          };
-
-          "ddg" = {
-            metaData.alias = "ddg";
-          };
-
-          "bing" = {
-            metaData.alias = "b";
-          };
-
-          "wikipedia" = {
-            metaData.alias = "wiki";
-          };
-
-          "perplexity" = {
-            metaData.alias = "p";
-          };
+          google.metaData.alias = "g";
+          ddg.metaData.alias = "ddg";
+          bing.metaData.alias = "b";
+          wikipedia.metaData.alias = "wiki";
+          perplexity.metaData.alias = "p";
 
           "No AI DuckDuckgo" = {
             urls = [{ template = "https://noai.duckduckgo.com/?q={searchTerms}"; }];
@@ -228,7 +214,7 @@
       };
 
       settings = {
-        # Privacy & Fingerprinting 
+        # Privacy
         "privacy.trackingprotection.enabled" = true;
         "privacy.donottrackheader.enabled" = true;
         "dom.security.https_only_mode" = true;
@@ -245,8 +231,10 @@
         "network.http.speculative-parallel-limit" = 0;
         "network.prefetch-next" = false;
         "nimbus.rollouts.enabled" = false;
+        "app.normandy.first_run" = false;
+        "browser.search.serpEventTelemetryCategorization.regionEnabled" = false;
 
-        # DNS over HTTPS 
+        # DNS over HTTPS
         "network.trr.mode" = 2;
         "network.trr.uri" = "https://mozilla.cloudflare-dns.com/dns-query";
         "network.trr.default_provider_uri" = "https://mozilla.cloudflare-dns.com/dns-query";
@@ -254,16 +242,10 @@
         "network.proxy.no_proxies_on" = "1.1.1.1\n";
         "doh-rollout.disable-heuristics" = true;
 
-        # Disable telemetry & studies
-        "toolkit.telemetry.enabled" = false;
-        "datareporting.healthreport.uploadEnabled" = false;
-        "app.normandy.first_run" = false;
-        "browser.search.serpEventTelemetryCategorization.regionEnabled" = false;
-
-        # Enable macOS Touch ID for security keys
+        # Security Keys / Passkeys
         "security.webauthn.enable_macos_passkeys" = true;
 
-        # Fonts 
+        # Fonts
         "font.default.x-western" = "sans-serif";
         "font.name.sans-serif.x-western" = "Maple Mono NF";
         "font.name.serif.x-western" = "Maple Mono NF";
@@ -276,7 +258,7 @@
         "font.size.variable.x-unicode" = 16;
         "font.size.monospace.x-unicode" = 16;
 
-        # Dark theme & Transparency
+        # Dark Theme & Transparency
         "toolkit.legacyUserProfileCustomizations.stylesheets" = true;
         "browser.theme.toolbar-theme" = 0;
         "layout.css.prefers-color-scheme.content-override" = 0;
@@ -285,13 +267,12 @@
         "zen.view.grey-out-inactive-windows" = false;
         "zen.view.window.scheme" = 0;
 
-        # Zen-specific UI & behavior
+        # Zen UI & Behavior
         "zen.view.compact" = true;
         "zen.view.compact.enable-at-startup" = true;
         "zen.urlbar.behavior" = "float";
         "zen.glance.activation-method" = "shift";
         "zen.swipe.is-fast-swipe" = false;
-        "zen.theme.gradient.show-custom-colors" = true;
         "zen.themes.disable-all" = false;
         "zen.workspaces.indicator-name-center" = false;
         "zen.workspaces.show-workspace-indicator" = true;
@@ -300,13 +281,11 @@
         "zen.site-data-panel.show-callout" = false;
         "nova.color.picker-gradient-new" = true;
         "nova.color.picker-grid" = true;
-        
+        "browser.urlbar.resultMenu.keyboardAccessible" = false;
+
         # Transparent Zen (642854b5-88b4-4c40-b256-e035532109df)
-        "mod.sameerasw.zen_bg_blur" = "50px";
         "mod.sameerasw.zen_bg_color_enabled" = false;
         "mod.sameerasw.zen_bg_img_enabled" = false;
-        "mod.sameerasw.zen_bg_img_not_fullscreen" = true;
-        "mod.sameerasw.zen_bg_opacity" = "0.8";
         "mod.sameerasw.zen_compact_sidebar_width" = "165px";
         "mod.sameerasw.zen_no_shadow" = true;
         "mod.sameerasw.zen_tab_switch_anim" = true;
@@ -325,15 +304,11 @@
         "mod.superpins.pins.grid-count" = "1";
         "uc.essentials.auto-grow" = false;
         "uc.essentials.box-like-corners" = false;
-        "uc.essentials.color-scheme" = "";
-        "uc.essentials.gap" = "";
         "uc.essentials.same-height" = false;
         "uc.essentials.transition-bg" = false;
         "uc.essentials.transition-speed" = "100ms";
-        "uc.essentials.width" = "";
         "uc.pins.transition-speed" = "100ms";
         "uc.remove-sidebar-scrollbar" = false;
-        "uc.superpins.border" = "";
 
         # Better Find Bar (a6335949-4465-4b71-926c-4a52d34bc9c0)
         "theme-better_find_bar-enable_custom_background" = false;
@@ -353,7 +328,6 @@
         # Custom uiFont (e74cb40a-f3b8-445a-9826-1b1b6e41b846)
         "theme.custom_uifont.custom" = "Maple Mono NF";
         "theme.custom_uifont.default" = "Custom";
-        "theme.custom_uifont.shadow" = "";
 
         # Better CtrlTab Panel (72f8f48d-86b9-4487-acea-eb4977b18f21)
         "psu.better_ctrltab.background" = "light-dark(rgba(144, 144, 144, 0.94), rgba(22, 22, 22, 0.92))";
@@ -369,7 +343,7 @@
         "psu.better_ctrltab.shadow_size" = "18px";
         "psu.better_ctrltab.zoom" = "0.8";
 
-        # Disable built-in AI features
+        # Disable Built-In AI Features
         "browser.ai.control.default" = "blocked";
         "browser.ai.control.linkPreviewKeyPoints" = "blocked";
         "browser.ai.control.pdfjsAltText" = "blocked";
@@ -388,7 +362,7 @@
         "browser.translations.enable" = false;
         "pdfjs.enableAltText" = false;
 
-        # New Tab & Startup behavior
+        # New Tab, Startup & Input Behavior
         "browser.newtabpage.activity-stream.feeds.section.topstories" = false;
         "browser.newtabpage.activity-stream.feeds.topsites" = false;
         "browser.newtabpage.activity-stream.hideLogo" = true;
@@ -402,7 +376,6 @@
         "browser.ctrlTab.sortByRecentlyUsed" = true;
         "browser.tabs.loadInBackground" = false;
         "browser.warnOnQuitShortcut" = false;
-        "browser.shell.checkDefaultBrowser" = false;
         "browser.sessionstore.restore_windows_to_virtual_desktop" = false;
         "general.smoothScroll" = true;
         "general.autoScroll" = false;
@@ -410,11 +383,9 @@
         "accessibility.typeaheadfind.flashBar" = 0;
         "extensions.pictureinpicture.enable_picture_in_picture_overrides" = true;
 
-        # Disable built-in password manager & autofill
+        # Disable Built-In Autofill & Search Suggestions
         "browser.urlbar.suggest.searches" = false;
         "browser.urlbar.suggest.recentsearches" = false;
-        "signon.rememberSignons" = false;
-        "signon.autofillForms" = false;
         "signon.generation.enabled" = false;
         "signon.management.page.breach-alerts.enabled" = false;
         "signon.firefoxRelay.feature" = "disabled";
@@ -448,7 +419,6 @@
 
         #zen-workspaces-button,
         #zen-current-workspace-indicator {
-          background-color: transparent !important;
           background: transparent !important;
           border: none !important;
           box-shadow: none !important;
