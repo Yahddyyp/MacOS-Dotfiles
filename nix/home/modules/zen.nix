@@ -312,8 +312,8 @@
         "uc.remove-sidebar-scrollbar" = false;
 
         # Better Find Bar (a6335949-4465-4b71-926c-4a52d34bc9c0)
-        "theme-better_find_bar-enable_custom_background" = false;
-        "theme.better_find_bar.custom_background" = "#112233";
+        "theme-better_find_bar-enable_custom_background" = true;
+        "theme.better_find_bar.custom_background" = "#11111b";
         "theme.better_find_bar.hide_find_status" = false;
         "theme.better_find_bar.hide_found_matches" = false;
         "theme.better_find_bar.hide_highlight" = "not_hide";
@@ -331,19 +331,19 @@
         "theme.custom_uifont.default" = "Custom";
 
         # Better CtrlTab Panel (72f8f48d-86b9-4487-acea-eb4977b18f21)
-        "psu.better_ctrltab.background" = "light-dark(rgba(144, 144, 144, 0.94), rgba(22, 22, 22, 0.92))";
-        "psu.better_ctrltab.padding" = "16px";
-        "psu.better_ctrltab.preview_border_color" = "light-dark(rgba(255, 255, 255, 0.1), rgba(1, 1, 1, 0.1))";
-        "psu.better_ctrltab.preview_border_width" = "1px";
-        "psu.better_ctrltab.preview_favicon_outdent" = "12px";
-        "psu.better_ctrltab.preview_favicon_size" = "36px";
-        "psu.better_ctrltab.preview_focus_background" = "light-dark(rgba(77, 77, 77, 0.8), rgba(204, 204, 204, 0.33))";
-        "psu.better_ctrltab.preview_font_size" = "13px";
-        "psu.better_ctrltab.preview_letter_spacing" = "0px";
-        "psu.better_ctrltab.roundness" = "28px";
-        "psu.better_ctrltab.shadow_size" = "18px";
-        "psu.better_ctrltab.zoom" = "0.8";
-
+        "psu.better_ctrltab.background" = "rgba(30, 30, 46, 0.96)";
+        "psu.better_ctrltab.padding" = "18px";
+        "psu.better_ctrltab.preview_border_color" = "rgba(0, 0, 0, 0)";
+        "psu.better_ctrltab.preview_border_width" = "0px";
+        "psu.better_ctrltab.preview_favicon_outdent" = "10px";
+        "psu.better_ctrltab.preview_favicon_size" = "32px";
+        "psu.better_ctrltab.preview_focus_background" = "rgba(203, 166, 247, 0.5)";
+        "psu.better_ctrltab.preview_font_size" = "15px";
+        "psu.better_ctrltab.preview_letter_spacing" = "0.2px";
+        "psu.better_ctrltab.roundness" = "22px";
+        "psu.better_ctrltab.shadow_size" = "24px";
+        "psu.better_ctrltab.zoom" = "0.9";
+        
         # Disable Built-In AI Features
         "browser.ai.control.default" = "blocked";
         "browser.ai.control.linkPreviewKeyPoints" = "blocked";
