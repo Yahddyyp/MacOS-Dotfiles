@@ -2,95 +2,6 @@
 {
   imports = [ inputs.zen-browser.homeModules.beta ];
 
-  home.file."Library/Application Support/zen/Profiles/default/customKeys.json".text = builtins.toJSON {
-    key_undoCloseWindow = {
-      modifiers = "control";
-      key = "A";
-    };
-
-    key_restoreLastClosedTabOrWindowOrSession = {
-      modifiers = "accel,shift";
-      key = "S";
-    };
-
-    key_screenshot = {
-      modifiers = "accel,shift";
-      key = "E";
-    };
-
-    key_privatebrowsing = {
-      modifiers = "accel,shift";
-      key = "N";
-    };
-
-    key_gotoHistory = {
-      modifiers = "accel,shift";
-      key = "Y";
-    };
-
-    key_toggleReaderMode = {
-      modifiers = "control,shift";
-      key = "R";
-    };
-
-    key_exitFullScreen_compat = {
-      modifiers = "alt,control";
-      key = "F";
-    };
-
-    key_exitFullScreen_old = {
-      modifiers = "accel,alt,control,shift";
-      key = "F";
-    };
-
-    key_enterFullScreen_old = {
-      modifiers = "accel,alt,control";
-      key = "F";
-    };
-
-    key_openAddons = {
-      modifiers = "accel,shift";
-      key = "A";
-    };
-
-    key_search2 = {
-      modifiers = "control,shift";
-      key = "F";
-    };
-
-    zen-compact-mode-show-sidebar = {
-      modifiers = "control";
-      key = "S";
-    };
-
-    zen-split-view-grid = {
-      modifiers = "control,shift";
-      key = "G";
-    };
-
-    zen-split-view-vertical = {
-      modifiers = "control,shift";
-      key = "V";
-    };
-
-    zen-split-view-horizontal = {
-      modifiers = "control,shift";
-      key = "H";
-    };
-
-    zen-split-view-unsplit = { };
-
-    zen-new-empty-split-view = {
-      modifiers = "control,shift";
-      key = "8";
-    };
-
-    cmd_zenCopyCurrentURL = {
-      modifiers = "accel,shift";
-      key = "C";
-    };
-  };
-
   programs.zen-browser = {
     enable = true;
     package = null;
@@ -138,6 +49,150 @@
         "f7c71d9a-bce2-420f-ae44-a64bd92975ab" # Better Unloaded Tabs
         "e74cb40a-f3b8-445a-9826-1b1b6e41b846" # Custom uiFont
         "72f8f48d-86b9-4487-acea-eb4977b18f21" # Better CtrlTab Panel
+      ];
+
+      keyboardShortcuts = [
+        {
+          id = "key_undoCloseWindow";
+          key = "A";
+          modifiers.control = true;
+        }
+        {
+          id = "key_restoreLastClosedTabOrWindowOrSession";
+          key = "S";
+          modifiers = {
+            accel = true;
+            shift = true;
+          };
+        }
+        {
+          id = "key_screenshot";
+          key = "E";
+          modifiers = {
+            accel = true;
+            shift = true;
+          };
+        }
+        {
+          id = "key_privatebrowsing";
+          key = "N";
+          modifiers = {
+            accel = true;
+            shift = true;
+          };
+        }
+        {
+          id = "key_gotoHistory";
+          key = "Y";
+          modifiers = {
+            accel = true;
+            shift = true;
+          };
+        }
+        {
+          id = "key_toggleReaderMode";
+          key = "R";
+          modifiers = {
+            control = true;
+            shift = true;
+          };
+        }
+        {
+          id = "key_exitFullScreen_compat";
+          key = "F";
+          modifiers = {
+            alt = true;
+            control = true;
+          };
+        }
+        {
+          id = "key_exitFullScreen_old";
+          key = "F";
+          modifiers = {
+            accel = true;
+            alt = true;
+            control = true;
+            shift = true;
+          };
+        }
+        {
+          id = "key_enterFullScreen_old";
+          key = "F";
+          modifiers = {
+            accel = true;
+            alt = true;
+            control = true;
+          };
+        }
+        {
+          id = "key_openAddons";
+          key = "A";
+          modifiers = {
+            accel = true;
+            shift = true;
+          };
+        }
+        {
+          id = "key_search2";
+          key = "F";
+          modifiers = {
+            control = true;
+            shift = true;
+          };
+        }
+        {
+          id = "zen-compact-mode-show-sidebar";
+          key = "S";
+          modifiers.control = true;
+        }
+        {
+          id = "zen-split-view-grid";
+          key = "G";
+          modifiers = {
+            control = true;
+            shift = true;
+          };
+        }
+        {
+          id = "zen-split-view-vertical";
+          key = "V";
+          modifiers = {
+            control = true;
+            shift = true;
+          };
+        }
+        {
+          id = "zen-split-view-horizontal";
+          key = "H";
+          modifiers = {
+            control = true;
+            shift = true;
+          };
+        }
+        {
+          id = "zen-split-view-unsplit";
+          key = "U";
+          modifiers = {
+            control = true;
+            shift = true;
+          };
+        }
+        {
+          id = "zen-new-empty-split-view";
+          key = "8";
+          modifiers = {
+            control = true;
+            shift = true;
+          };
+        }
+        {
+          id = "cmd_zenCopyCurrentURL";
+          key = "C";
+          modifiers = {
+            accel = true;
+            shift = true;
+          };
+        }
       ];
 
       search = {
