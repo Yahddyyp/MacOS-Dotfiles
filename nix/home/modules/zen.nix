@@ -309,7 +309,7 @@
         "uc.essentials.transition-bg" = false;
         "uc.essentials.transition-speed" = "100ms";
         "uc.pins.transition-speed" = "100ms";
-        "uc.remove-sidebar-scrollbar" = false;
+        "uc.remove-sidebar-scrollbar" = true;
 
         # Better Find Bar (a6335949-4465-4b71-926c-4a52d34bc9c0)
         "theme-better_find_bar-enable_custom_background" = true;
@@ -331,7 +331,7 @@
         "theme.custom_uifont.default" = "Custom";
 
         # Better CtrlTab Panel (72f8f48d-86b9-4487-acea-eb4977b18f21)
-        "psu.better_ctrltab.background" = "rgba(30, 30, 46, 0.96)";
+        "psu.better_ctrltab.background" = "rgba(17, 17, 27, 1)";
         "psu.better_ctrltab.padding" = "18px";
         "psu.better_ctrltab.preview_border_color" = "rgba(0, 0, 0, 0)";
         "psu.better_ctrltab.preview_border_width" = "0px";
