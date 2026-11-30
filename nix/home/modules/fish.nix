@@ -14,7 +14,7 @@
       la = "eza --icons --long --group-directories-first --header --git --inode --blocksize --all";
       lT = "eza --icons --tree --group-directories-first --all";
       lt = "eza --icons --tree --group-directories-first";
-      cat = "bat";
+      cat = "bat --paging=never";
     };
 
     functions = {

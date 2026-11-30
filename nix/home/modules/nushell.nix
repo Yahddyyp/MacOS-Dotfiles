@@ -99,7 +99,7 @@
       vim = "nvim";
       vi = "nvim";
       ff = "fastfetch";
-      cat = "bat";
+      cat = "bat --paging=never";
       cd = "z";
       lT = "eza --icons --tree --group-directories-first --all";
       lt = "eza --icons --tree --group-directories-first";
