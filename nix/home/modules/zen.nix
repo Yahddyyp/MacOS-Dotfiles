@@ -292,8 +292,6 @@
         # DNS over HTTPS
         "network.trr.mode" = 2;
         "network.trr.uri" = "https://mozilla.cloudflare-dns.com/dns-query";
-        "network.trr.default_provider_uri" = "https://mozilla.cloudflare-dns.com/dns-query";
-        "network.trr.custom_uri" = "";
         "network.proxy.no_proxies_on" = "1.1.1.1\n";
         "doh-rollout.disable-heuristics" = true;
 
