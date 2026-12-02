@@ -16,7 +16,7 @@
     settings = {
       user = {
         name = "Yahddyyp";
-        email = "Yahddyyp@gmail.com";
+        email = "yahddyyp+gh@gmail.com";
       };
 
       init.defaultBranch = "main";
