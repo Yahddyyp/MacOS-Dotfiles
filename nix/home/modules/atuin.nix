@@ -47,7 +47,7 @@
         "bearer"
         "api[_-]?key"
         "gh\\s+auth\\s+login"
-        "pass\\s+(show|insert|generate)"
+        "^pass\\b"
         "gpg\\s+--import"
         "^source\\s+.*\\.env"
         "^ls(\\s|$)"
