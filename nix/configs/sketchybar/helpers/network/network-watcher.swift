@@ -12,8 +12,23 @@ struct NetState: Equatable {
 }
 
 var lastState: NetState?
+var debounceWorkItem: DispatchWorkItem?
 
-func readNetwork() -> NetState {
+func hasActiveUtunIPv4(_ store: SCDynamicStore) -> Bool {
+    guard let keys = SCDynamicStoreCopyKeyList(store, "State:/Network/Interface/utun.*/IPv4" as CFString) as? [CFString] else {
+        return false
+    }
+    for key in keys {
+        if let dict = SCDynamicStoreCopyValue(store, key) as? [String: Any],
+           let addrs = dict["Addresses"] as? [String],
+           !addrs.isEmpty {
+            return true
+        }
+    }
+    return false
+}
+
+func readNetwork(_ store: SCDynamicStore) -> NetState {
     let task = Process()
     let pipe = Pipe()
     task.executableURL = URL(fileURLWithPath: "/sbin/route")
@@ -37,22 +52,28 @@ func readNetwork() -> NetState {
         return NetState(connected: false, vpn: false)
     }
 
-    return NetState(connected: true, vpn: iface.hasPrefix("utun"))
+    let isVpn = iface.hasPrefix("utun") || iface.hasPrefix("ipsec") || hasActiveUtunIPv4(store)
+    return NetState(connected: true, vpn: isVpn)
 }
 
-func pushUpdate() {
-    let state = readNetwork()
-    guard state != lastState else { return }
-    lastState = state
+func pushUpdate(_ store: SCDynamicStore) {
+    debounceWorkItem?.cancel()
+    let item = DispatchWorkItem {
+        let state = readNetwork(store)
+        guard state != lastState else { return }
+        lastState = state
 
-    let task = Process()
-    task.executableURL = URL(fileURLWithPath: sketchybarPath)
-    task.arguments = [
-        "--trigger", "network_update",
-        "CONNECTED=\(state.connected ? 1 : 0)",
-        "VPN=\(state.vpn ? 1 : 0)",
-    ]
-    try? task.run()
+        let task = Process()
+        task.executableURL = URL(fileURLWithPath: sketchybarPath)
+        task.arguments = [
+            "--trigger", "network_update",
+            "CONNECTED=\(state.connected ? 1 : 0)",
+            "VPN=\(state.vpn ? 1 : 0)",
+        ]
+        try? task.run()
+    }
+    debounceWorkItem = item
+    DispatchQueue.main.asyncAfter(deadline: .now() + 0.35, execute: item)
 }
 
 let pidFile = "/tmp/sketchybar_network_watcher.pid"
@@ -64,8 +85,8 @@ if let oldPidStr = try? String(contentsOfFile: pidFile, encoding: .utf8),
 try? "\(getpid())".write(toFile: pidFile, atomically: true, encoding: .utf8)
 
 var context = SCDynamicStoreContext(version: 0, info: nil, retain: nil, release: nil, copyDescription: nil)
-guard let store = SCDynamicStoreCreate(nil, "sketchybar.network" as CFString, { _, _, _ in
-    pushUpdate()
+guard let store = SCDynamicStoreCreate(nil, "sketchybar.network" as CFString, { store, _, _ in
+    pushUpdate(store)
 }, &context) else {
     exit(1)
 }
@@ -79,5 +100,5 @@ SCDynamicStoreSetNotificationKeys(store, nil, patterns)
 let runLoopSource = SCDynamicStoreCreateRunLoopSource(nil, store, 0)
 CFRunLoopAddSource(CFRunLoopGetCurrent(), runLoopSource, .defaultMode)
 
-pushUpdate()
+pushUpdate(store)
 CFRunLoopRun()

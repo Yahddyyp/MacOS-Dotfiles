@@ -32,6 +32,7 @@ in
     firefox
     localsend
     anki-bin
+    proton-vpn
   ];
 
   # Apps that need stable signing identities
@@ -103,7 +104,6 @@ in
 
     casks = [
       "raycast"
-      "protonvpn"
       "vorssaint"
       "steam"
       "karabiner-elements"
