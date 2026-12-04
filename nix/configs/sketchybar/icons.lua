@@ -621,6 +621,7 @@ local icons = {
 	["Replit"] = ":replit:",
 	["Repo Prompt"] = ":repo_prompt:",
 	["Resilio Sync"] = ":resilio_sync:",
+	["Rex"] = ":rex:",
 	["Rider"] = ":rider:",
 	["Rio"] = ":rio:",
 	["Roblox"] = ":roblox:",
