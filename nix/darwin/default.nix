@@ -96,7 +96,6 @@ in
     ];
 
     brews = [
-      "neofetch"
       "mole"
       "workmux"
       "removemacai"
