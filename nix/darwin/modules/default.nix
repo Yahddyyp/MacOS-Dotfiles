@@ -7,6 +7,6 @@
     ./sketchybar.nix
     ./spicetify.nix
     ./vesktop.nix
-    ./launchd.nix
+    ./nh.nix
   ];
 }
