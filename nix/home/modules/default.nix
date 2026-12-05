@@ -27,6 +27,7 @@
     ./tmux.nix
     ./tuicr.nix
     ./yazi.nix
+    ./zed.nix
     ./zen.nix
     ./zoxide.nix
     ./zsh.nix

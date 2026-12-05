@@ -41,6 +41,8 @@
     ffmpeg
     imagemagick
     glow
+    nixd
+    nixfmt
   ];
 
   catppuccin = {

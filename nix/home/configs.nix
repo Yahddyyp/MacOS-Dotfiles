@@ -5,5 +5,4 @@ in {
   xdg.configFile."fastfetch"  = { source = ../configs/fastfetch; recursive = true; };
   xdg.configFile."nvim"       = { source = config.lib.file.mkOutOfStoreSymlink "${repoConfigsDir}/nvim"; };
   xdg.configFile."sketchybar" = { source = ../configs/sketchybar; recursive = true; };
-  xdg.configFile."zed"        = { source = config.lib.file.mkOutOfStoreSymlink "${repoConfigsDir}/zed"; };
 }
