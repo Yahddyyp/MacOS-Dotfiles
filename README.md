@@ -1,4 +1,4 @@
-# MacOS Dotfiles
+# nixbook
 
 ![Full Setup](assets/Desktop.png)
 
@@ -18,7 +18,7 @@ curl --proto '=https' --tlsv1.2 -sSfL https://nixos.org/nix/install | sh -s -- -
 
 Clone the repo into a dir called dotfiles:
 ```bash
-git clone https://github.com/Yahddyyp/MacOS-Dotfiles.git ~/dotfiles
+git clone https://github.com/Yahddyyp/nixbook.git ~/dotfiles
 ```
 
 > [!NOTE] 
